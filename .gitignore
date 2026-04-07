@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+dist/
+build/
+.venv/
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PathForge local test runs (generated output, not source code)
+demo_run/
+demo_inputs/
+demo_from_files/
+demo_run_venv/
+script_demo_run/
+final_check_run/
+real_runs/
+test_preset_run/
+test_real_reaction_*/
+test_ready_*/
+to_run_vasp_batch_*/
+
+# Temporary / generated files
+FULL_SOURCE_DUMP.txt
+CHATGPT_REVIEW_PROMPT.md
+GPTPRO_STRATEGY_PROMPT.md
+PathForge_Current_Status_*.md
+MatterSim_v4_Results_Summary.md
+Git-*.exe
+
+# Data archives (not source code)
+260303/
+260303-*.zip

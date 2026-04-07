@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pathforge"
+version = "0.1.0"
+description = "A lightweight MVP for endpoint-informed crystal pathway generation."
+requires-python = ">=3.9"
+dependencies = [
+  "numpy>=1.20",
+  "scipy>=1.6",
+]
+
+[project.scripts]
+pathforge = "pathforge.cli:main"
+
+[tool.setuptools]
+packages = ["pathforge"]

@@ -1,0 +1,8 @@
+top_k: 2
+nn_cutoff: 2.8
+collision_cutoff: 1.4
+weights:
+  w1: 1.0
+  w2: 0.25
+  w3: 0.1
+  w4: 10.0
